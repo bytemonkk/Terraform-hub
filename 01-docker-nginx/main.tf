@@ -24,7 +24,7 @@ resource "docker_container" "web_server" {
 
   ports {
     internal = 80
-    external = 8081
+    external = 9090
     ip       = "127.0.0.1"
   }
 }
