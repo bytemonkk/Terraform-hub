@@ -54,4 +54,4 @@ terraform destroy
 - Understanding resource dependencies
 - Managing Terraform state
 - Understanding the Terraform lifecycle
-- Version-controlling infrastructure configurations
+- Version-controlling infrastructure
